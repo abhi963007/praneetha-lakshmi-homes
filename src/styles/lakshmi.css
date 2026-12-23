@@ -1,0 +1,22 @@
+/* Lakshmi Homes adjustments on top of the shared design system. */
+.hl { background: linear-gradient(180deg, #4f97ee 0%, #7db9fd 34%, #cfe4fd 100%); }
+.hl-inner .hl-the { font-size: clamp(2rem, 1rem + 4.4vw, 5.6rem) !important; line-height: 1.1; }
+.hl-inner .hl-word, .hl-inner .hl-the, .hl-inner .hl-side, .hl-inner .hl-by, .hl-inner .hl-tag { filter: drop-shadow(0 2px 14px rgba(8, 36, 80, 0.45)); }
+.sf-logo { width: 15rem; height: auto; }
+.mp-brand-logo { object-fit: contain; }
+.lh-map { display: block; width: 100%; height: auto; border-radius: 1.25rem; }
+.lh-contact { display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; margin: 1.2rem 0 0.6rem; font-weight: 600; }
+
+/* Hero: keep the big word clear of the roofline; "Homes" and the tagline sit at the foot. */
+.hl .hl-bg > img, .hl .hl-bg > video { top: max(calc(34svh - 17.7vw), calc(100svh - 66.7vw)); bottom: auto; width: 100%; height: auto; aspect-ratio: 3 / 2; -webkit-mask-size: cover; mask-size: cover; }
+.hl .hl-bg > img:not(.hl-fg) { -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 24%); mask-image: linear-gradient(180deg, transparent 0, #000 24%); }
+.hl::after { content: ""; position: absolute; inset: auto 0 0 0; height: 34%; z-index: 4; pointer-events: none; background: linear-gradient(180deg, transparent, rgba(6, 34, 20, 0.82)); }
+.hl .hl-inner-up { inset: auto 0 1.8rem 0; padding-top: 0; }
+.hl .hl-inner-up .hl-top, .hl .hl-inner-up .hl-word { display: none; }
+@media (max-width: 700px) {
+  .hl .hl-bg > img, .hl .hl-bg > video { top: auto; bottom: 0; height: 62svh; aspect-ratio: auto; object-fit: cover; object-position: 30% bottom; -webkit-mask-position: 30% bottom; mask-position: 30% bottom; }
+}
+
+.gw-word, .gw-word .gw-the, .gw-word .gw-main, .gw-sub { color: #fff !important; -webkit-text-fill-color: #fff; text-shadow: 0 2px 18px rgba(4, 20, 12, 0.7); }
+.sf .sf-logo { width: 14rem !important; height: auto !important; max-width: 100%; }
+.hl { height: 100svh; min-height: 560px !important; }
