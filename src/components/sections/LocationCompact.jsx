@@ -109,6 +109,7 @@ function ReachIcon({ name }) {
     car: <><path {...p} d="M5 16V11l2-5h14l2 5v5" /><path {...p} d="M4 16h20v4H4z" /><circle {...p} cx="8.5" cy="20" r="1.5" /><circle {...p} cx="19.5" cy="20" r="1.5" /><path {...p} d="M5 11h18" /></>,
     cap: <><path {...p} d="M2 10l12-5 12 5-12 5z" /><path {...p} d="M7 12.5V18c2 2 12 2 14 0v-5.5" /><path {...p} d="M26 10v6" /></>,
     plus: <path {...p} d="M11 3h6v8h8v6h-8v8h-6v-8H3v-6h8z" />,
+    building: <><path {...p} d="M4 24h20" /><path {...p} d="M6 24V10h7v14" /><path {...p} d="M13 24V4h9v20" /><path {...p} d="M9.5 14v0M9.5 18v0M17.5 9v0M17.5 13v0M17.5 17v0" /></>,
     bag: <><path {...p} d="M6 9h16l-1 16H7z" /><path {...p} d="M10 12V7a4 4 0 0 1 8 0v5" /></>,
   };
   return <svg viewBox="0 0 28 28" width="30" height="30" aria-hidden="true" className="reach-icon">{paths[name]}</svg>;

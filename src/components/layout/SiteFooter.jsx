@@ -1,15 +1,19 @@
+import { MAP_URL } from "../../data/site";
 const EXPLORE = [
   [`Home`, `/`],
   [`Villas`, `/#villas`],
   [`Clubhouse`, `/#amenities`],
   [`Location`, `/#location`],
+  [`FAQs`, `/#faqs`],
   [`Enquire`, `/#contact`],
 ];
 const PROJECTS = [
   [`Praneeta Developers`, `https://praneetadevelopers.in`],
+  [`Privacy policy`, `https://praneetadevelopers.in/privacy-policy`],
+  [`Disclaimer`, `https://praneetadevelopers.in/disclaimer`],
 ];
 const LEGAL = [
-  [`TG RERA`, `https://rera.telangana.gov.in/`],
+  [`Project location`, MAP_URL],
 ];
 const list = (rows) => (
   <ul>
@@ -62,7 +66,7 @@ function SiteFooter() {
               </li>
             </ul>
             <p className="sf-addr">
-              3rd Floor, Vista Hermosa – Lumbini Enclave, Gachibowli, Hyderabad 500032
+              3rd Floor, Vista Hermosa – Lumbini Enclave, Backside Preston Prime Mall, Gachibowli, Hyderabad, Telangana 500032
             </p>
             <div className="sf-social sf-legal">
               {LEGAL.map(([t, h]) => (

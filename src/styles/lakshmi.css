@@ -20,3 +20,25 @@
 .gw-word, .gw-word .gw-the, .gw-word .gw-main, .gw-sub { color: #fff !important; -webkit-text-fill-color: #fff; text-shadow: 0 2px 18px rgba(4, 20, 12, 0.7); }
 .sf .sf-logo { width: 14rem !important; height: auto !important; max-width: 100%; }
 .hl { height: 100svh; min-height: 560px !important; }
+
+/* Full project name on one line in the hero. */
+.hl .hl-inner .hl-word { font-size: min(10.6vw, 24vh) !important; white-space: nowrap; }
+.hl .hl-by { max-width: 90vw; margin-inline: auto; text-wrap: balance; letter-spacing: 0.02em; }
+@media (max-width: 700px) { .hl .hl-inner .hl-word { font-size: 12.4vw !important; } .hl .hl-tag { font-size: 0.58rem; letter-spacing: 0.12em; gap: 0.5rem; justify-content: center; } .hl .hl-tag i { margin-right: 0.5rem; } }
+
+.lh-dev { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.lh-dev-stats { display: flex; flex-wrap: wrap; gap: 1.5rem 3rem; margin: 2rem 0; }
+.lh-dev-stats dt { font-family: var(--font-heading); font-size: clamp(2.6rem, 5vw, 4.2rem); line-height: 1; color: #e8c56d; }
+.lh-dev-stats dd { margin: 0.5rem 0 0; font-size: 0.9rem; }
+.lh-dev-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid rgba(232, 197, 109, 0.35); }
+.lh-dev-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 1.05rem 0; border-bottom: 1px solid rgba(232, 197, 109, 0.35); }
+.lh-dev-list span:first-child { font-family: var(--font-heading); font-size: clamp(1.3rem, 2vw, 1.8rem); }
+.lh-dev-list span:last-child { font-size: 0.9rem; opacity: 0.8; }
+.lh-faq { max-width: 62rem; }
+.lh-faq .ip-acc-title { text-transform: none; }
+@media (max-width: 800px) { .lh-dev { grid-template-columns: 1fr; } }
+.lh-dev .ip-link-btn { color: #e8c56d; }
+.hl .hl-tag span { white-space: nowrap; }
+@media (max-width: 700px) { .hl .hl-inner .hl-word { font-size: 11.2vw !important; } .hl .hl-tag { font-size: 0.6rem; letter-spacing: 0.08em; } }
+@media (min-width: 701px) { .hl .hl-inner .hl-word { font-size: min(8.7vw, 22vh) !important; } }
+@media (min-width: 1024px) { .lh-dev { padding-inline: 5.5rem; } }

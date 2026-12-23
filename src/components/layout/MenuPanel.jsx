@@ -6,6 +6,7 @@ const PREVIEW = [
   [/villas/, `lh-elevation-east-day-1600.webp`, `East & West facing`],
   [/amenities/, `lh-clubhouse-day-1600.webp`, `Clubhouse & greens`],
   [/location/, `lh-street-west-day-1600.webp`, `Kardanur, Hyderabad`],
+  [/developer/, `lh-street-west-night-1600.webp`, `Since 2005`],
   [/contact/, `lh-clubhouse-night-1600.webp`, `Visit us`],
   [/.*/, `lh-street-east-night-1600.webp`, `New launch`],
 ];

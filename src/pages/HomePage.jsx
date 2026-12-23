@@ -8,6 +8,8 @@ import ServicesShowcase from "../components/sections/ServicesShowcase";
 import LocationCompact from "../components/sections/LocationCompact";
 import ClubhouseCards from "../components/sections/ClubhouseCards";
 import GalleryWindowMerge from "../components/sections/GalleryWindowMerge";
+import DeveloperSection from "../components/sections/DeveloperSection";
+import FaqSection from "../components/sections/FaqSection";
 import ContactSection from "../components/sections/ContactSection";
 import CtaPosterPhoto from "../components/sections/CtaPosterPhoto";
 import { ENQUIRE_CTA, NAV_ITEMS, SITE_NAME } from "../data/site";
@@ -20,6 +22,8 @@ import {
   AMENITIES,
   GALLERY,
   CTA,
+  DEVELOPER_INFO,
+  FAQS,
 } from "../data/home";
 
 export default function HomePage() {
@@ -54,6 +58,12 @@ export default function HomePage() {
       </div>
       <div id="gallery" data-section="gallery" data-scene data-gallery>
         <GalleryWindowMerge {...GALLERY} />
+      </div>
+      <div id="developer">
+        <DeveloperSection {...DEVELOPER_INFO} />
+      </div>
+      <div id="faqs">
+        <FaqSection items={FAQS} />
       </div>
       <div id="cta" data-section="cta" data-scene>
         <CtaPosterPhoto {...CTA} />

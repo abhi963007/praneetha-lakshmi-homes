@@ -1,6 +1,6 @@
 import SectionHeading from "../inner/SectionHeading";
 import FancyForm from "../inner/FancyForm";
-import { PHONE, PHONE_HREF, WHATSAPP_HREF, EMAIL, SALES_OFFICE, SITE_NAME } from "../../data/site";
+import { PHONE, PHONE_HREF, WHATSAPP_HREF, EMAIL, MAP_URL, CORPORATE_OFFICE, SALES_OFFICE, SITE_NAME } from "../../data/site";
 
 const FIELDS = [
   { name: "name", label: "Name", required: true },
@@ -25,6 +25,8 @@ export default function ContactSection() {
               <a href={WHATSAPP_HREF} target="_blank" rel="noopener">WhatsApp ↗</a>
               <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             </p>
+            <p className="lh-contact"><a href={MAP_URL} target="_blank" rel="noopener">Open project location in Google Maps ↗</a></p>
+            <p className="ip-small">{CORPORATE_OFFICE.label}: {CORPORATE_OFFICE.address}</p>
             <p className="ip-small">{SALES_OFFICE.label}: {SALES_OFFICE.address}</p>
           </div>
           <div className="cr-form-card">
